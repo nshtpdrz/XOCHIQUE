@@ -1,0 +1,168 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <title>Colección — XOCHIQUE</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Colección 2026 de XOCHIQUE. Moda contemporánea mexicana, piezas únicas con raíz artesanal.">
+  <meta name="keywords" content="moda mexicana, diseño contemporáneo, artesanía, XOCHIQUE, colección 2026">
+  <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,500;0,700;1,500;1,700&family=Montserrat:wght@300;400;500;600&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+  <link rel="stylesheet" href="coleccion.css">
+</head>
+<body>
+
+  <!-- Page Transition Overlay -->
+  <div class="page-transition" id="pageTransition"></div>
+
+  <!-- Navbar -->
+  <header class="navbar dark-nav">
+    <a href="index.html" class="navbar-logo">XOCHIQUE</a>
+    <nav>
+      <a href="index.html">Inicio</a>
+      <a href="historia.html">Historia</a>
+      <a href="coleccion.html">Colección</a>
+      <a href="contacto.php">Contacto</a>
+      <a href="login.php">Mi cuenta</a>
+      <a href="logout.php">Cerrar Sesión</a>
+      <a href="#" class="navbar-cart" id="cartToggle" aria-label="Carrito">
+        ✦
+        <span class="cart-count" id="cartCount">0</span>
+      </a>
+    </nav>
+  </header>
+
+  <!-- Page Hero con typewriter -->
+  <div class="page-hero col-hero" data-title="COLECCIÓN">
+    <span class="section-label reveal">2026</span>
+    <h1 class="reveal delay-1">La Colección</h1>
+    <p class="reveal delay-2" id="typewriterTarget"></p>
+    <!-- Flor SVG minimalista decorativa -->
+    <div class="hero-flor" aria-hidden="true">
+      <svg viewBox="0 0 120 120" fill="none" xmlns="http://www.w3.org/2000/svg">
+        <g opacity="0.18">
+          <ellipse cx="60" cy="30" rx="8" ry="22" fill="white" transform="rotate(0 60 60)"/>
+          <ellipse cx="60" cy="30" rx="8" ry="22" fill="white" transform="rotate(45 60 60)"/>
+          <ellipse cx="60" cy="30" rx="8" ry="22" fill="white" transform="rotate(90 60 60)"/>
+          <ellipse cx="60" cy="30" rx="8" ry="22" fill="white" transform="rotate(135 60 60)"/>
+          <ellipse cx="60" cy="30" rx="8" ry="22" fill="white" transform="rotate(180 60 60)"/>
+          <ellipse cx="60" cy="30" rx="8" ry="22" fill="white" transform="rotate(225 60 60)"/>
+          <ellipse cx="60" cy="30" rx="8" ry="22" fill="white" transform="rotate(270 60 60)"/>
+          <ellipse cx="60" cy="30" rx="8" ry="22" fill="white" transform="rotate(315 60 60)"/>
+          <circle cx="60" cy="60" r="10" fill="white"/>
+        </g>
+      </svg>
+    </div>
+  </div>
+
+  <!-- Colección Grid -->
+  <section class="collection-section">
+
+    <!-- Filtros -->
+    <div class="collection-filters reveal">
+      <button class="filter-btn active" data-filter="all">Todo</button>
+      <button class="filter-btn" data-filter="vestidos">Vestidos</button>
+      <button class="filter-btn" data-filter="tops">Tops</button>
+      <button class="filter-btn" data-filter="faldas">Faldas</button>
+      <button class="filter-btn" data-filter="accesorios">Accesorios</button>
+      <button class="filter-btn" data-filter="edicion">Edición Limitada</button>
+    </div>
+
+    <div class="collection-grid" id="productosGrid"></div>
+
+  </section>
+
+  <!-- Modal de Producto -->
+  <div class="modal-overlay" id="modalOverlay">
+    <div class="modal-box">
+      <button class="modal-close" id="modalClose">✕</button>
+      <div class="modal-img">
+        <img id="modalImg" src="" alt="" style="width:100%;height:100%;object-fit:cover;">
+      </div>
+      <div class="modal-content">
+        <div class="modal-tag" id="modalTag">Categoría</div>
+        <h2 class="modal-title" id="modalTitle">Nombre</h2>
+        <div class="modal-price" id="modalPrice">$0</div>
+        <p class="modal-desc" id="modalDesc">Descripción</p>
+
+        <div class="modal-sizes">
+          <div class="sizes-label">Selecciona tu talla</div>
+          <div class="sizes-grid">
+            <button class="size-btn">XS</button>
+            <button class="size-btn">S</button>
+            <button class="size-btn selected">M</button>
+            <button class="size-btn">L</button>
+            <button class="size-btn">XL</button>
+          </div>
+        </div>
+
+        <div class="modal-cantidad">
+          <label for="modalCantidad">Cantidad</label>
+          <div class="cantidad-control">
+            <button class="cantidad-btn" id="cantMinus">−</button>
+            <input type="number" id="modalCantidad" value="1" min="1" max="99">
+            <button class="cantidad-btn" id="cantPlus">+</button>
+          </div>
+        </div>
+
+        <button class="modal-add-btn magnetic-btn" id="modalAddBtn">Agregar al carrito</button>
+      </div>
+    </div>
+  </div>
+
+  <!-- Footer -->
+  <footer class="footer">
+    <div class="footer-top">
+      <div class="footer-brand">
+        <div class="footer-logo-wrap">
+          <span class="footer-logo-name">XOCHIQUE</span>
+        </div>
+        <p>Moda contemporánea con alma mexicana.</p>
+        <div class="footer-social">
+          <a href="#" class="social-btn">ig</a>
+          <a href="#" class="social-btn">fb</a>
+          <a href="#" class="social-btn">tt</a>
+        </div>
+      </div>
+      <div class="footer-links">
+        <h4>Navegación</h4>
+        <a href="index.html">Inicio</a>
+        <a href="historia.html">Historia</a>
+        <a href="coleccion.html">Colección</a>
+        <a href="contacto.php">Contacto</a>
+      </div>
+      <div class="footer-links">
+        <h4>Contacto</h4>
+        <p>hola@xochique.mx</p>
+        <p>Ciudad de México</p>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <p>© 2026 XOCHIQUE — Todos los derechos reservados</p>
+      <p>Diseño con raíz</p>
+    </div>
+  </footer>
+
+  <!-- Carrito Drawer -->
+  <div class="cart-backdrop" id="cartBackdrop"></div>
+  <div class="cart-drawer" id="cartDrawer">
+    <div class="cart-header">
+      <h2>Tu carrito</h2>
+      <button class="cart-close" id="cartClose">✕</button>
+    </div>
+    <div class="cart-items" id="cartItems"></div>
+    <div class="cart-footer">
+      <div class="cart-total">
+        <span>Total</span>
+        <span class="cart-total-amount" id="cartTotal">$0</span>
+      </div>
+      <button class="cart-checkout-btn magnetic-btn" id="cartCheckout">Finalizar compra</button>
+    </div>
+  </div>
+
+  <!-- Toast -->
+  <div class="toast" id="toast"></div>
+
+  <script src="coleccion.js"></script>
+</body>
+</html>

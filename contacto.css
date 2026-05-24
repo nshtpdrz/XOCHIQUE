@@ -1,0 +1,90 @@
+/* ================================================
+   XOCHIQUE — contacto.css
+================================================ */
+
+/* Page transition (misma que coleccion.css) */
+.page-transition {
+  position: fixed;
+  inset: 0;
+  background: var(--color-dark);
+  z-index: 9998;
+  transform: scaleY(0);
+  transform-origin: bottom;
+  pointer-events: none;
+}
+.page-transition.entering {
+  animation: ptEnter 0.5s cubic-bezier(0.76, 0, 0.24, 1) forwards;
+}
+.page-transition.leaving {
+  transform-origin: top;
+  animation: ptLeave 0.5s cubic-bezier(0.76, 0, 0.24, 1) forwards;
+}
+@keyframes ptEnter {
+  from { transform: scaleY(0); transform-origin: bottom; }
+  to   { transform: scaleY(1); transform-origin: bottom; }
+}
+@keyframes ptLeave {
+  from { transform: scaleY(1); transform-origin: top; }
+  to   { transform: scaleY(0); transform-origin: top; }
+}
+
+/* Form errors */
+.form-group.has-error input,
+.form-group.has-error select,
+.form-group.has-error textarea {
+  border-color: var(--color-accent) !important;
+}
+
+.form-group.has-error .form-line {
+  background: var(--color-accent) !important;
+  width: 100% !important;
+}
+
+.form-error-msg {
+  display: block;
+  font-size: 10px;
+  color: var(--color-accent);
+  letter-spacing: 1px;
+  margin-top: 6px;
+  font-weight: 500;
+}
+
+.form-error-general {
+  background: rgba(201,74,47,0.08);
+  border-left: 3px solid var(--color-accent);
+  color: var(--color-accent);
+  font-size: 12px;
+  padding: 14px 18px;
+  margin-bottom: 24px;
+  letter-spacing: 0.5px;
+}
+
+/* Form success */
+.form-success {
+  display: none;
+  text-align: center;
+  padding: 60px 40px;
+}
+
+.form-success.visible {
+  display: block;
+}
+
+.form-success h3 {
+  font-family: var(--font-display);
+  font-size: 1.8rem;
+  color: var(--color-primary);
+  margin-bottom: 12px;
+}
+
+.form-success p {
+  font-size: 13px;
+  line-height: 2;
+  color: var(--color-muted);
+}
+
+/* Magnetic button */
+.magnetic-btn {
+  position: relative;
+  transition: transform 0.3s cubic-bezier(0.16, 1, 0.3, 1) !important;
+}

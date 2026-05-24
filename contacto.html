@@ -1,0 +1,197 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <title>Contacto — XOCHIQUE</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,500;0,700;1,500;1,700&family=Montserrat:wght@300;400;500;600&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <!-- Navbar -->
+  <header class="navbar dark-nav">
+    <a href="index.html" class="navbar-logo">XOCHIQUE</a>
+    <nav>
+      <a href="index.html">Inicio</a>
+      <a href="historia.html">Historia</a>
+      <a href="coleccion.html">Colección</a>
+      <a href="contacto.html">Contacto</a>
+      <a href="#" class="navbar-cart" aria-label="Carrito">
+        ✦
+        <span class="cart-count">0</span>
+      </a>
+    </nav>
+  </header>
+
+  <!-- Page Hero -->
+  <div class="page-hero" data-title="HOLA">
+    <span class="section-label reveal">Estamos aquí</span>
+    <h1 class="reveal delay-1">Hablemos</h1>
+    <p class="reveal delay-2">Cada mensaje que recibimos lo leemos nosotros. Sin bots, sin respuestas automáticas.</p>
+  </div>
+
+  <!-- Contacto -->
+  <section class="contact-section">
+
+    <!-- Info -->
+    <div class="contact-info reveal-left">
+      <span class="section-label">Encuéntranos</span>
+      <h2>¿Tienes una<br>pregunta, idea<br>o propuesta?</h2>
+      <p>
+        Nos interesa saber de ti. Tanto si buscas una pieza específica, quieres colaborar o simplemente quieres conocer más sobre el proceso detrás de cada colección.
+      </p>
+
+      <div class="contact-data">
+        <div class="contact-data-item">
+          <span class="contact-data-label">Email</span>
+          <span class="contact-data-value">hola@xochique.mx</span>
+        </div>
+        <div class="contact-data-item">
+          <span class="contact-data-label">Ubicación</span>
+          <span class="contact-data-value">Ciudad de México, México</span>
+        </div>
+        <div class="contact-data-item">
+          <span class="contact-data-label">Respuesta promedio</span>
+          <span class="contact-data-value">24 — 48 horas hábiles</span>
+        </div>
+        <div class="contact-data-item">
+          <span class="contact-data-label">Redes sociales</span>
+          <span class="contact-data-value">@xochique.mx</span>
+        </div>
+      </div>
+    </div>
+
+    <!-- Formulario -->
+    <div class="reveal-right">
+      <div class="contact-form">
+        <form>
+          <div class="form-group">
+            <label>Nombre</label>
+            <input type="text" placeholder="Tu nombre completo" required>
+            <div class="form-line"></div>
+          </div>
+
+          <div class="form-group">
+            <label>Correo electrónico</label>
+            <input type="email" placeholder="tu@correo.com" required>
+            <div class="form-line"></div>
+          </div>
+
+          <div class="form-group">
+            <label>Asunto</label>
+            <select>
+              <option value="" disabled selected>Selecciona un tema</option>
+              <option>Pregunta sobre un producto</option>
+              <option>Pedido personalizado</option>
+              <option>Colaboración</option>
+              <option>Prensa</option>
+              <option>Otro</option>
+            </select>
+            <div class="form-line"></div>
+          </div>
+
+          <div class="form-group">
+            <label>Mensaje</label>
+            <textarea placeholder="Cuéntanos en qué te podemos ayudar..." required></textarea>
+            <div class="form-line"></div>
+          </div>
+
+          <button type="submit" class="form-submit">Enviar mensaje</button>
+        </form>
+
+        <div class="form-success">
+          <h3>Mensaje enviado ✦</h3>
+          <p>Gracias por escribirnos. Te responderemos pronto.</p>
+        </div>
+      </div>
+    </div>
+
+  </section>
+
+  <!-- FAQ rápido -->
+  <section style="padding: 80px 8%; background: var(--color-surface);">
+    <div style="max-width: 780px; margin: 0 auto;">
+      <span class="section-label reveal">Preguntas frecuentes</span>
+      <h2 class="reveal delay-1" style="font-family: var(--font-display); font-size: clamp(1.8rem, 3vw, 2.5rem); color: var(--color-primary); margin: 12px 0 48px;">Las más comunes</h2>
+
+      <div style="display: flex; flex-direction: column; gap: 0;">
+
+        <div class="faq-item reveal" style="padding: 28px 0; border-bottom: 1px solid rgba(90,62,43,0.12);">
+          <h4 style="font-family: var(--font-display); font-size: 1.1rem; color: var(--color-dark); margin-bottom: 10px;">¿Hacen envíos fuera de México?</h4>
+          <p style="font-size: 13px; line-height: 1.9; color: var(--color-muted);">Por el momento solo hacemos envíos dentro de la República Mexicana. Estamos trabajando en ampliar nuestro alcance. Si estás fuera, escríbenos y buscamos una solución.</p>
+        </div>
+
+        <div class="faq-item reveal delay-1" style="padding: 28px 0; border-bottom: 1px solid rgba(90,62,43,0.12);">
+          <h4 style="font-family: var(--font-display); font-size: 1.1rem; color: var(--color-dark); margin-bottom: 10px;">¿Puedo pedir una pieza personalizada?</h4>
+          <p style="font-size: 13px; line-height: 1.9; color: var(--color-muted);">Sí, seleccionamos ciertos proyectos de personalización según temporada. Escríbenos con tu idea y te contamos si es posible. El proceso toma entre 3 y 6 semanas.</p>
+        </div>
+
+        <div class="faq-item reveal delay-2" style="padding: 28px 0; border-bottom: 1px solid rgba(90,62,43,0.12);">
+          <h4 style="font-family: var(--font-display); font-size: 1.1rem; color: var(--color-dark); margin-bottom: 10px;">¿Las tallas son estándar?</h4>
+          <p style="font-size: 13px; line-height: 1.9; color: var(--color-muted);">Nuestras piezas tienen cortes amplios. Siempre incluimos una guía de medidas detallada en cada producto. Si tienes dudas, contáctanos antes de tu compra.</p>
+        </div>
+
+        <div class="faq-item reveal delay-3" style="padding: 28px 0;">
+          <h4 style="font-family: var(--font-display); font-size: 1.1rem; color: var(--color-dark); margin-bottom: 10px;">¿Aceptan devoluciones?</h4>
+          <p style="font-size: 13px; line-height: 1.9; color: var(--color-muted);">Aceptamos cambios en los primeros 15 días si la prenda no ha sido usada y conserva su etiqueta. Para piezas de edición limitada, las condiciones varían. Contáctanos directamente.</p>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- Footer -->
+  <footer class="footer">
+    <div class="footer-top">
+      <div class="footer-brand">
+        <div class="footer-logo-wrap">
+          <img src="img/logo-footer.png" alt="XOCHIQUE">
+          <span class="footer-logo-name">XOCHIQUE</span>
+        </div>
+        <p>Moda contemporánea con alma mexicana.</p>
+        <div class="footer-social">
+          <a href="#" class="social-btn">ig</a>
+          <a href="#" class="social-btn">fb</a>
+          <a href="#" class="social-btn">tt</a>
+        </div>
+      </div>
+      <div class="footer-links">
+        <h4>Navegación</h4>
+        <a href="index.html">Inicio</a>
+        <a href="historia.html">Historia</a>
+        <a href="coleccion.html">Colección</a>
+        <a href="contacto.html">Contacto</a>
+      </div>
+      <div class="footer-links">
+        <h4>Contacto</h4>
+        <p>hola@xochique.mx</p>
+        <p>Ciudad de México</p>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <p>© 2026 XOCHIQUE — Todos los derechos reservados</p>
+      <p>Diseño con raíz</p>
+    </div>
+  </footer>
+
+  <!-- Carrito Drawer -->
+  <div class="cart-backdrop"></div>
+  <div class="cart-drawer">
+    <div class="cart-header">
+      <h2>Tu carrito</h2>
+      <button class="cart-close">✕</button>
+    </div>
+    <div class="cart-items"></div>
+    <div class="cart-footer">
+      <div class="cart-total">
+        <span>Total</span>
+        <span class="cart-total-amount">$0</span>
+      </div>
+      <button class="cart-checkout-btn">Finalizar compra</button>
+    </div>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
